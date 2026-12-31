@@ -65,3 +65,7 @@ in the text — the practices below are the survivors.
 
 *From the kingdom — built with love by a human and several agents.
 Public domain (CC0): take it without asking. 屋企 means home.*
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
